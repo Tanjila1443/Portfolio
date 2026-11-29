@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Multi-page software engineering portfolio for Tanjila Akter Tonni featuring projects, technical skills, education, and contact." />
+  <meta property="og:title" content="Tanjila Akter Tonni — Portfolio" />
+  <meta property="og:description" content="Multi-page software engineering portfolio for Tanjila Akter Tonni featuring projects, technical skills, education, and contact." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Projects | Tanjila Akter Tonni</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // apply the saved theme before the page is drawn
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark"); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="root">
+    <div class="flex min-h-screen flex-col" style="background-color:var(--bg);color:var(--ink)">
+      <header class="sticky top-0 z-40 border-b backdrop-blur-md" style="background-color:var(--nav-bg);border-color:var(--line)">
+        <nav aria-label="Primary navigation" class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-7 gap-y-3 px-6 py-4"><a href="index.html" data-page="index.html" class="shrink-0 whitespace-nowrap text-lg font-extrabold tracking-tight" style="color:var(--ink)">Tanjila<span style="color:var(--accent)">.</span></a>
+          <ul id="desktopMenu" class="hidden items-center gap-7 md:flex">
+            <li><a href="index.html" data-page="index.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">Home</a>
+            </li>
+            <li><a href="about.html" data-page="about.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">About</a>
+            </li>
+            <li><a href="skills.html" data-page="skills.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">Skills</a>
+            </li>
+            <li><a href="projects.html" data-page="projects.html" aria-current="page" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--accent);font-weight:600;border-color:var(--accent)">Projects</a>
+            </li>
+            <li><a href="contact.html" data-page="contact.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">Contact</a>
+            </li>
+          </ul>
+          <div class="flex shrink-0 items-center gap-2.5">
+            <button id="themeBtn" type="button" aria-pressed="false" class="min-h-[38px] cursor-pointer whitespace-nowrap rounded-lg border px-3.5 py-1.5 text-sm font-semibold transition-colors" style="background-color:var(--panel);border-color:var(--line);color:var(--ink)">Dark mode</button>
+            <button id="menuBtn" type="button" aria-expanded="false" aria-label="Toggle navigation menu" class="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-semibold md:hidden" style="background-color:var(--panel);border-color:var(--line);color:var(--ink)"><span id="iconOpen"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="16" width="16" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></span><span id="iconClose" class="hidden"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="16" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span>Menu</span></button>
+          </div>
+          <ul id="mobileMenu" class="hidden flex w-full flex-col gap-1 border-t pt-3 md:hidden" style="border-color:var(--line)">
+            <li><a href="index.html" data-page="index.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">Home</a>
+            </li>
+            <li><a href="about.html" data-page="about.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">About</a>
+            </li>
+            <li><a href="skills.html" data-page="skills.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">Skills</a>
+            </li>
+            <li><a href="projects.html" data-page="projects.html" class="block py-2 text-[0.95rem]" style="color:var(--accent);font-weight:600">Projects</a>
+            </li>
+            <li><a href="contact.html" data-page="contact.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main id="content" tabindex="-1" class="mx-auto w-full max-w-5xl flex-1 px-6 py-16 outline-none">
+        <section class="page-enter"><span class="mb-3 inline-block rounded-md border px-2.5 py-1 text-[0.8125rem] font-semibold" style="background-color:var(--accent-soft);border-color:var(--accent-border);color:var(--accent)">Projects</span>
+          <h1 class="mb-4 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-[3rem]">Things I&#x27;ve Built</h1>
+          <p class="mb-10 max-w-[62ch] text-[1.0625rem]" style="color:var(--soft-ink)">Here are three projects from my coursework and practice, along with the tools I used and what each one taught me.</p>
+          <div class="grid gap-7">
+            <article class="grid grid-cols-1 items-stretch overflow-hidden rounded-2xl border lg:grid-cols-[1fr_1.05fr]" style="background-color:var(--panel);border-color:var(--line)">
+              <div class="flex items-center justify-center border-b p-6 lg:border-b-0 lg:border-r" style="background-color:var(--surface-subtle);border-color:var(--line)"><img src="assets/pharmasync.png" alt="PharmaSync pharmacy inventory and POS system screenshot" class="max-h-[340px] w-full rounded-lg border bg-white object-contain" style="border-color:var(--line)"/>
+              </div>
+              <div class="flex flex-col justify-center p-6">
+                <h2 class="mb-1 text-2xl font-bold">PharmaSync</h2>
+                <p class="mb-4 text-[0.95rem] font-semibold" style="color:var(--accent)">Offline-First Pharmacy Inventory &amp; POS System</p>
+                <div class="mb-5 space-y-2.5 text-[0.95rem]" style="color:var(--soft-ink);line-height:1.68">
+                  <p><strong style="color:var(--ink)">What it does:</strong> Lets pharmacy branches keep recording sales and tracking medicine batches even if the internet goes down, then syncs those sales back to the head office once connected again.</p>
+                  <p><strong style="color:var(--ink)">Tools used:</strong> Java, Spring Boot, Spring Security, H2 Database, Docker Compose, JUnit 5, and Testcontainers.</p>
+                  <p><strong style="color:var(--ink)">What I learned:</strong> How to handle batch expiry order (selling earliest-expiring stock first), write tests for offline sync, and prevent duplicate records when reconnecting.</p>
+                </div>
+                <div class="mb-6 flex flex-wrap gap-2"><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Java</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Spring Boot</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">H2 Database</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Docker Compose</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">JUnit 5</span>
+                </div>
+                <div class="flex flex-wrap gap-3"><a href="https://pharmasync-branch-1.onrender.com/login" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--accent);border-color:var(--accent);color:var(--on-accent)"><span>Live Demo – Branch</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a href="https://pharmasync-head-office.onrender.com/login" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--panel);border-color:var(--line-strong);color:var(--ink)"><span>Live Demo – Head Office</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a href="https://github.com/Tanjila1443/pharmasync" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--panel);border-color:var(--line-strong);color:var(--ink)"><span>GitHub</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                </div>
+              </div>
+            </article>
+            <article class="grid grid-cols-1 items-stretch overflow-hidden rounded-2xl border lg:grid-cols-[1fr_1.05fr]" style="background-color:var(--panel);border-color:var(--line)">
+              <div class="flex items-center justify-center border-b p-6 lg:border-b-0 lg:border-r" style="background-color:var(--surface-subtle);border-color:var(--line)"><img src="assets/twintrust.png" alt="TwinTrust citizen land verification platform screenshot" class="max-h-[340px] w-full rounded-lg border bg-white object-contain" style="border-color:var(--line)"/>
+              </div>
+              <div class="flex flex-col justify-center p-6">
+                <h2 class="mb-1 text-2xl font-bold">TwinTrust</h2>
+                <p class="mb-4 text-[0.95rem] font-semibold" style="color:var(--accent)">Land Verification Platform (2-Member Team Project)</p>
+                <div class="mb-5 space-y-2.5 text-[0.95rem]" style="color:var(--soft-ink);line-height:1.68">
+                  <p><strong style="color:var(--ink)">What it does:</strong> Helps people look up land details and warning flags in one place, with a Bangla and English language toggle and an admin review step before records go public.</p>
+                  <p><strong style="color:var(--ink)">Tools used:</strong> HTML5, CSS3, JavaScript, Node.js, Express.js, MySQL, JWT, and bcrypt.</p>
+                  <p><strong style="color:var(--ink)">What I learned:</strong> Collaborating with a teammate using Git, protecting routes with JWT tokens, and keeping layouts readable in both Bangla and English on mobile screens.</p>
+                </div>
+                <div class="mb-6 flex flex-wrap gap-2"><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">HTML5</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">CSS3</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">JavaScript</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Node.js</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Express.js</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">MySQL</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">JWT</span>
+                </div>
+                <div class="flex flex-wrap gap-3"><a href="https://twintrust.onrender.com" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--accent);border-color:var(--accent);color:var(--on-accent)"><span>Live Demo</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a href="https://github.com/Israt-tanni-Mihu/TwinTrust" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--panel);border-color:var(--line-strong);color:var(--ink)"><span>GitHub</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                </div>
+              </div>
+            </article>
+            <article class="grid grid-cols-1 items-stretch overflow-hidden rounded-2xl border lg:grid-cols-[1fr_1.05fr]" style="background-color:var(--panel);border-color:var(--line)">
+              <div class="flex items-center justify-center border-b p-6 lg:border-b-0 lg:border-r" style="background-color:var(--surface-subtle);border-color:var(--line)"><img src="assets/gadgethub.png" alt="GadgetHub e-commerce shopping cart screenshot" class="max-h-[340px] w-full rounded-lg border bg-white object-contain" style="border-color:var(--line)"/>
+              </div>
+              <div class="flex flex-col justify-center p-6">
+                <h2 class="mb-1 text-2xl font-bold">GadgetHub</h2>
+                <p class="mb-4 text-[0.95rem] font-semibold" style="color:var(--accent)">E-Commerce Shopping Cart App</p>
+                <div class="mb-5 space-y-2.5 text-[0.95rem]" style="color:var(--soft-ink);line-height:1.68">
+                  <p><strong style="color:var(--ink)">What it does:</strong> Loads tech products dynamically without reloading the page and lets shoppers add or remove items while updating subtotal, discount, and tax totals right away.</p>
+                  <p><strong style="color:var(--ink)">Tools used:</strong> JavaScript, Node.js, Express.js, HTML5, CSS3, REST APIs, and the Fetch API.</p>
+                  <p><strong style="color:var(--ink)">What I learned:</strong> Connecting front-end JavaScript directly to Express JSON routes and keeping cart math accurate whenever quantities change.</p>
+                </div>
+                <div class="mb-6 flex flex-wrap gap-2"><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">JavaScript</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Node.js</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">Express.js</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">HTML5</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">CSS3</span><span class="inline-flex items-center rounded-md border px-2.5 py-1 text-xs font-medium" style="background-color:var(--bg);border-color:var(--line);color:var(--soft-ink)">REST APIs</span>
+                </div>
+                <div class="flex flex-wrap gap-3"><a href="https://gadgethub-hzi6.onrender.com" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--accent);border-color:var(--accent);color:var(--on-accent)"><span>Live Demo</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a><a href="https://github.com/Tanjila1443/GadgetHub" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-lg border px-4 py-2 text-[0.9rem] font-semibold transition-colors" style="background-color:var(--panel);border-color:var(--line-strong);color:var(--ink)"><span>GitHub</span><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer class="mt-auto border-t" style="background-color:var(--panel);border-color:var(--line)">
+        <div class="mx-auto flex max-w-5xl flex-col items-center justify-center gap-3.5 px-6 py-8 text-center">
+          <div class="flex items-center justify-center gap-3.5" aria-label="Social links"><a href="https://github.com/Tanjila1443" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="grid h-10 w-10 place-items-center rounded-full border transition-transform hover:-translate-y-0.5" style="background-color:var(--bg);border-color:var(--line);color:var(--ink)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="mailto:tonni23105101443@diu.edu.bd" aria-label="Email Tanjila Akter Tonni" class="grid h-10 w-10 place-items-center rounded-full border transition-transform hover:-translate-y-0.5" style="background-color:var(--bg);border-color:var(--line);color:var(--ink)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
+          </div>
+          <p class="text-sm" style="color:var(--soft-ink)">© 2026 Tanjila Akter Tonni. All Rights Reserved.</p>
+        </div>
+        <button id="topBtn" type="button" aria-label="Back to top" class="fixed bottom-5 right-5 z-50 grid h-11 w-11 cursor-pointer place-items-center rounded-full border shadow-md transition-transform hover:-translate-y-0.5" style="background-color:var(--panel);border-color:var(--line-strong);color:var(--accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="19" width="19" xmlns="http://www.w3.org/2000/svg"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

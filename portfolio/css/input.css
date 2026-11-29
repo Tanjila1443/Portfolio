@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Warm Off-White & Deep Emerald — Light Mode Default */
+:root {
+  --bg: #faf9f6;
+  --panel: #ffffff;
+  --surface-subtle: #f4f3ef;
+  --nav-bg: rgba(250, 249, 246, 0.92);
+  --line: #e5e7eb;
+  --line-strong: #d1d5db;
+  --ink: #18181b;
+  --soft-ink: #52525b;
+  --accent: #047857;
+  --accent-dark: #065f46;
+  --accent-soft: #ecfdf5;
+  --accent-border: #a7f3d0;
+  --on-accent: #ffffff;
+  --success: #047857;
+  --error: #b91c1c;
+  color-scheme: light;
+}
+
+/* Deep Charcoal & Mint Emerald — Dark Mode Toggle */
+.dark {
+  --bg: #121212;
+  --panel: #1c1c1e;
+  --surface-subtle: #242426;
+  --nav-bg: rgba(18, 18, 18, 0.92);
+  --line: #2c2c2e;
+  --line-strong: #3a3a3c;
+  --ink: #f4f4f5;
+  --soft-ink: #a1a1aa;
+  --accent: #34d399;
+  --accent-dark: #10b981;
+  --accent-soft: rgba(52, 211, 153, 0.12);
+  --accent-border: rgba(52, 211, 153, 0.28);
+  --on-accent: #052e22;
+  --success: #34d399;
+  --error: #f87171;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: clip;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.22;
+  color: var(--ink);
+}
+
+p {
+  line-height: 1.72;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.typing-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-left: 4px;
+  background: currentColor;
+  animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.page-enter {
+  animation: pageFadeIn 0.3s ease-out;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .page-enter,
+  .typing-caret {
+    animation: none;
+  }
+}

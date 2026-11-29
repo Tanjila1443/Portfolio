@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Multi-page software engineering portfolio for Tanjila Akter Tonni featuring projects, technical skills, education, and contact." />
+  <meta property="og:title" content="Tanjila Akter Tonni — Portfolio" />
+  <meta property="og:description" content="Multi-page software engineering portfolio for Tanjila Akter Tonni featuring projects, technical skills, education, and contact." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Contact | Tanjila Akter Tonni</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // apply the saved theme before the page is drawn
+    try { if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark"); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="root">
+    <div class="flex min-h-screen flex-col" style="background-color:var(--bg);color:var(--ink)">
+      <header class="sticky top-0 z-40 border-b backdrop-blur-md" style="background-color:var(--nav-bg);border-color:var(--line)">
+        <nav aria-label="Primary navigation" class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-7 gap-y-3 px-6 py-4"><a href="index.html" data-page="index.html" class="shrink-0 whitespace-nowrap text-lg font-extrabold tracking-tight" style="color:var(--ink)">Tanjila<span style="color:var(--accent)">.</span></a>
+          <ul id="desktopMenu" class="hidden items-center gap-7 md:flex">
+            <li><a href="index.html" data-page="index.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">Home</a>
+            </li>
+            <li><a href="about.html" data-page="about.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">About</a>
+            </li>
+            <li><a href="skills.html" data-page="skills.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">Skills</a>
+            </li>
+            <li><a href="projects.html" data-page="projects.html" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--soft-ink);font-weight:500;border-color:transparent">Projects</a>
+            </li>
+            <li><a href="contact.html" data-page="contact.html" aria-current="page" class="inline-block shrink-0 whitespace-nowrap border-b-2 py-1.5 text-[0.95rem] transition-colors" style="color:var(--accent);font-weight:600;border-color:var(--accent)">Contact</a>
+            </li>
+          </ul>
+          <div class="flex shrink-0 items-center gap-2.5">
+            <button id="themeBtn" type="button" aria-pressed="false" class="min-h-[38px] cursor-pointer whitespace-nowrap rounded-lg border px-3.5 py-1.5 text-sm font-semibold transition-colors" style="background-color:var(--panel);border-color:var(--line);color:var(--ink)">Dark mode</button>
+            <button id="menuBtn" type="button" aria-expanded="false" aria-label="Toggle navigation menu" class="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-lg border px-3 py-1.5 text-sm font-semibold md:hidden" style="background-color:var(--panel);border-color:var(--line);color:var(--ink)"><span id="iconOpen"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="16" width="16" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></span><span id="iconClose" class="hidden"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="16" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></span><span>Menu</span></button>
+          </div>
+          <ul id="mobileMenu" class="hidden flex w-full flex-col gap-1 border-t pt-3 md:hidden" style="border-color:var(--line)">
+            <li><a href="index.html" data-page="index.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">Home</a>
+            </li>
+            <li><a href="about.html" data-page="about.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">About</a>
+            </li>
+            <li><a href="skills.html" data-page="skills.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">Skills</a>
+            </li>
+            <li><a href="projects.html" data-page="projects.html" class="block py-2 text-[0.95rem]" style="color:var(--soft-ink);font-weight:500">Projects</a>
+            </li>
+            <li><a href="contact.html" data-page="contact.html" class="block py-2 text-[0.95rem]" style="color:var(--accent);font-weight:600">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+      <main id="content" tabindex="-1" class="mx-auto w-full max-w-5xl flex-1 px-6 py-16 outline-none">
+        <section class="page-enter">
+          <div class="mb-10 max-w-[680px]"><span class="mb-3 inline-block rounded-md border px-2.5 py-1 text-[0.8125rem] font-semibold" style="background-color:var(--accent-soft);border-color:var(--accent-border);color:var(--accent)">Contact</span>
+            <h1 class="mb-4 text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-[3rem]">Get in Touch</h1>
+            <p class="text-[1.0625rem]" style="color:var(--soft-ink)">I&#x27;m open to entry-level opportunities in full-stack development, Java development, and software engineering. Feel free to reach out.</p>
+          </div>
+          <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-[0.85fr_1.15fr]">
+            <aside aria-label="Contact information" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-1">
+              <article class="flex items-start gap-4 rounded-[14px] border p-5" style="background-color:var(--panel);border-color:var(--line)">
+                <div class="grid h-10 w-10 shrink-0 place-items-center rounded-[9px] border" style="background-color:var(--surface-subtle);border-color:var(--line);color:var(--accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </div>
+                <div class="flex min-w-0 flex-col items-start gap-1"><span class="text-xs font-semibold" style="color:var(--soft-ink)">Email</span><a href="mailto:tonni23105101443@diu.edu.bd" class="break-all text-[0.95rem] font-semibold underline underline-offset-4" style="color:var(--accent)">tonni23105101443@diu.edu.bd</a>
+                  <button type="button" id="copyBtn" class="mt-1.5 min-h-[32px] cursor-pointer rounded-[7px] border px-3 py-1 text-xs font-semibold" style="background-color:var(--bg);border-color:var(--line-strong);color:var(--ink)">Copy Email</button>
+                </div>
+              </article>
+              <article class="flex items-start gap-4 rounded-[14px] border p-5" style="background-color:var(--panel);border-color:var(--line)">
+                <div class="grid h-10 w-10 shrink-0 place-items-center rounded-[9px] border" style="background-color:var(--surface-subtle);border-color:var(--line);color:var(--accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="flex min-w-0 flex-col items-start gap-1"><span class="text-xs font-semibold" style="color:var(--soft-ink)">Phone</span><a href="tel:+8801537625172" class="text-[0.95rem] font-semibold tabular-nums underline underline-offset-4" style="color:var(--accent)">+880 1537-625172</a>
+                </div>
+              </article>
+              <article class="flex items-start gap-4 rounded-[14px] border p-5" style="background-color:var(--panel);border-color:var(--line)">
+                <div class="grid h-10 w-10 shrink-0 place-items-center rounded-[9px] border" style="background-color:var(--surface-subtle);border-color:var(--line);color:var(--accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="flex min-w-0 flex-col items-start gap-1"><span class="text-xs font-semibold" style="color:var(--soft-ink)">Location</span>
+                  <p class="text-[0.95rem] font-semibold" style="color:var(--ink)">Dhaka, Bangladesh</p>
+                </div>
+              </article>
+              <article class="flex items-start gap-4 rounded-[14px] border p-5" style="background-color:var(--panel);border-color:var(--line)">
+                <div class="grid h-10 w-10 shrink-0 place-items-center rounded-[9px] border" style="background-color:var(--surface-subtle);border-color:var(--line);color:var(--accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </div>
+                <div class="flex min-w-0 flex-col items-start gap-1"><span class="text-xs font-semibold" style="color:var(--soft-ink)">GitHub</span><a href="https://github.com/Tanjila1443" target="_blank" rel="noopener noreferrer" class="break-all text-[0.95rem] font-semibold underline underline-offset-4" style="color:var(--accent)">github.com/Tanjila1443</a>
+                </div>
+              </article>
+              <article class="flex flex-wrap items-center justify-between gap-4 rounded-[14px] border p-5 sm:col-span-2 lg:col-span-1" style="background-color:var(--panel);border-color:var(--line)">
+                <div><strong class="block text-base">Resume / CV</strong>
+                  <p class="mt-0.5 text-sm" style="color:var(--soft-ink)">Download my latest PDF resume.</p>
+                </div><a href="cv/Tanjila_Akter_Tonni_CV.pdf" target="_blank" rel="noopener noreferrer" download="Tanjila_Akter_Tonni_CV.pdf" class="inline-flex min-h-[40px] items-center gap-2 rounded-[9px] border px-4 py-2 text-sm font-semibold" style="background-color:var(--bg);border-color:var(--line-strong);color:var(--ink)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg><span>Download CV</span></a>
+              </article>
+            </aside>
+            <form id="contactForm" novalidate="" class="rounded-2xl border p-6 sm:p-8" style="background-color:var(--panel);border-color:var(--line)">
+              <div class="mb-6">
+                <h2 class="mb-1.5 text-[1.4rem] font-bold">Send a message</h2>
+                <p class="text-[0.95rem]" style="color:var(--soft-ink)">Fill out your details below and I&#x27;ll get back to you as soon as I can.</p>
+              </div>
+              <div class="mb-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <label class="block text-[0.9rem] font-semibold"><span class="mb-1.5 block">Your Name</span><input id="name" name="name" type="text" placeholder="Enter your full name" autoComplete="name" required="" class="min-h-[44px] w-full rounded-[9px] border px-3.5 py-2.5 text-[0.95rem] font-normal outline-none" style="background-color:var(--bg);border-color:var(--line-strong);color:var(--ink)" value=""/></label>
+                <label class="block text-[0.9rem] font-semibold"><span class="mb-1.5 block">Your Email</span><input id="email" name="email" type="email" placeholder="e.g. name@example.com" autoComplete="email" required="" class="min-h-[44px] w-full rounded-[9px] border px-3.5 py-2.5 text-[0.95rem] font-normal outline-none" style="background-color:var(--bg);border-color:var(--line-strong);color:var(--ink)" value=""/></label>
+              </div>
+              <fieldset class="mb-5 rounded-[9px] border px-4 py-3.5" style="background-color:var(--bg);border-color:var(--line)">
+                <legend class="px-1.5 text-sm font-semibold">You are a</legend>
+                <div class="flex flex-wrap gap-x-6 gap-y-2 pt-1">
+                  <label class="inline-flex min-h-[34px] cursor-pointer items-center gap-2 text-[0.925rem] font-medium"><input type="radio" class="h-4 w-4 cursor-pointer" style="accent-color:var(--accent)" name="role" checked="" value="Recruiter"/><span>Recruiter</span></label>
+                  <label class="inline-flex min-h-[34px] cursor-pointer items-center gap-2 text-[0.925rem] font-medium"><input type="radio" class="h-4 w-4 cursor-pointer" style="accent-color:var(--accent)" name="role" value="Teacher"/><span>Teacher</span></label>
+                  <label class="inline-flex min-h-[34px] cursor-pointer items-center gap-2 text-[0.925rem] font-medium"><input type="radio" class="h-4 w-4 cursor-pointer" style="accent-color:var(--accent)" name="role" value="Student"/><span>Student</span></label>
+                </div>
+              </fieldset>
+              <label class="mb-5 block text-[0.9rem] font-semibold"><span class="mb-1.5 block">Subject</span>
+                <select id="subject" name="subject" required="" class="min-h-[44px] w-full cursor-pointer rounded-[9px] border px-3.5 py-2.5 text-[0.95rem] font-normal outline-none" style="background-color:var(--bg);border-color:var(--line-strong);color:var(--ink)">
+                  <option value="" selected="">Choose a subject</option>
+                  <option value="Job Opportunity">Job Opportunity</option>
+                  <option value="Project Discussion">Project Discussion</option>
+                  <option value="Academic Question">Academic Question</option>
+                  <option value="General Message">General Message</option>
+                </select></label>
+              <label class="mb-5 block text-[0.9rem] font-semibold"><span class="mb-1.5 block">Message</span>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required="" class="min-h-[140px] w-full resize-y rounded-[9px] border px-3.5 py-3 text-[0.95rem] font-normal outline-none" style="background-color:var(--bg);border-color:var(--line-strong);color:var(--ink)"></textarea></label>
+              <label class="mb-6 inline-flex min-h-[34px] cursor-pointer items-center gap-2 text-[0.925rem] font-medium"><input id="wantReply" name="wantReply" type="checkbox" class="h-4 w-4 cursor-pointer" style="accent-color:var(--accent)"/><span>I would like a reply</span></label>
+              <div class="flex flex-col items-start gap-3">
+                <div class="flex w-full flex-wrap items-center gap-4">
+                  <button type="submit" class="inline-flex min-h-[44px] w-full cursor-pointer items-center justify-center gap-2 rounded-[9px] border px-5 py-2.5 text-[0.95rem] font-semibold transition-transform hover:-translate-y-0.5 sm:w-auto" style="background-color:var(--accent);border-color:var(--accent);color:var(--on-accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="15" width="15" xmlns="http://www.w3.org/2000/svg"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg><span>Send Message</span></button>
+                  <p id="status" role="status" aria-live="polite" class="hidden text-sm font-medium"></p>
+                </div>
+                <p class="text-[0.85rem]" style="color:var(--soft-ink)">Clicking Send Message will open your email app / Gmail to send the message.</p>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+      <footer class="mt-auto border-t" style="background-color:var(--panel);border-color:var(--line)">
+        <div class="mx-auto flex max-w-5xl flex-col items-center justify-center gap-3.5 px-6 py-8 text-center">
+          <div class="flex items-center justify-center gap-3.5" aria-label="Social links"><a href="https://github.com/Tanjila1443" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="grid h-10 w-10 place-items-center rounded-full border transition-transform hover:-translate-y-0.5" style="background-color:var(--bg);border-color:var(--line);color:var(--ink)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg></a><a href="mailto:tonni23105101443@diu.edu.bd" aria-label="Email Tanjila Akter Tonni" class="grid h-10 w-10 place-items-center rounded-full border transition-transform hover:-translate-y-0.5" style="background-color:var(--bg);border-color:var(--line);color:var(--ink)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
+          </div>
+          <p class="text-sm" style="color:var(--soft-ink)">© 2026 Tanjila Akter Tonni. All Rights Reserved.</p>
+        </div>
+        <button id="topBtn" type="button" aria-label="Back to top" class="fixed bottom-5 right-5 z-50 grid h-11 w-11 cursor-pointer place-items-center rounded-full border shadow-md transition-transform hover:-translate-y-0.5" style="background-color:var(--panel);border-color:var(--line-strong);color:var(--accent)"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="lucide" aria-hidden="true" height="19" width="19" xmlns="http://www.w3.org/2000/svg"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
