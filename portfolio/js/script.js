@@ -151,9 +151,16 @@ $(function () {
     const body = "Name: " + name + "\nEmail: " + email + "\nRole: " + role +
       "\nReply requested: " + reply + "\n\nMessage:\n" + message;
 
-    showStatus("Opening your email app / Gmail compose window...", "success");
-    window.location.href = "mailto:tonni23105101443@diu.edu.bd?subject=" +
-      encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    showStatus("Opening Gmail compose window...", "success");
+
+    // Open Gmail directly and prefill the recipient, subject, and message.
+    const recipient = "tonni23105101443@diu.edu.bd";
+    const gmailComposeUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=" +
+      encodeURIComponent(recipient) +
+      "&su=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+
+    window.location.href = gmailComposeUrl;
   });
 
   // ---------- 7. Back to top ----------
